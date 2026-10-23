@@ -1,5 +1,5 @@
 # 1. Install dependencies only when needed
-FROM node:20-slim AS deps
+FROM node:22-slim AS deps
 
 WORKDIR /app
 
@@ -10,7 +10,7 @@ COPY .yarn .yarn
 RUN corepack enable && yarn --immutable
 
 # 2. Rebuild the source code only when needed
-FROM node:20-slim AS builder
+FROM node:22-slim AS builder
 RUN apt-get update && apt-get install -y --no-install-recommends openssl git
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules

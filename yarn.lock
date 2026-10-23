@@ -5655,14 +5655,14 @@ __metadata:
     react-toastify: "npm:10.0.5"
     react-tracked: "npm:^2.0.0"
     secure-password: "npm:4.0.0"
-    sortablejs: "npm:1.15.6"
+    sortablejs: "npm:1.15.7"
     tailwind-merge: "npm:2.3.0"
     tailwindcss: "npm:^3.4.0"
     ts-jest: "npm:28.0.8"
     typescript: "npm:5.9"
     univis-api: "npm:0.0.3"
     use-read-time: "npm:1.0.3"
-    xss: "npm:1.0.15"
+    xss: "npm:1.0.16"
     zod: "npm:3.23.8"
   languageName: unknown
   linkType: soft
@@ -13769,10 +13769,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sortablejs@npm:1.15.6":
-  version: 1.15.6
-  resolution: "sortablejs@npm:1.15.6"
-  checksum: 10c0/a75dcf53e5613b4106d46434e40114830f9c6449b3b439bc1925c1fbf0a0c1f044727a8f3d4ae1759fa7beaa33e7eb0c4a413e6aa88d6026577b59f3658ff727
+"sortablejs@npm:1.15.7":
+  version: 1.15.7
+  resolution: "sortablejs@npm:1.15.7"
+  checksum: 10c0/6bfec9876bb66cb401377a52d5b4f832b8841ea55e3d290e4a885e129233558e91253f1e539a3a6374fb0a4575d6fb91567d6f46ebcb3613a808a6562dea4a76
   languageName: node
   linkType: hard
 
@@ -15624,15 +15624,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"xss@npm:1.0.15":
-  version: 1.0.15
-  resolution: "xss@npm:1.0.15"
+"xss@npm:1.0.16":
+  version: 1.0.16
+  resolution: "xss@npm:1.0.16"
   dependencies:
     commander: "npm:^2.20.3"
     cssfilter: "npm:0.0.10"
   bin:
     xss: bin/xss
-  checksum: 10c0/9b31bee62a208f78e2b7bc8154e3ee87d980f4661dc4ab850ce6f4de7bc50eb152f0bdc13fa759ff8ab6d9bfdf8c0d79cf9f6f86249872b92181912309bccd08
+  checksum: 10c0/22d44e568b1860c219954c2b8d22ed8f84eb98e24d054e9c2b3c33f5a1330fea658041c6ef7574215b31eee07bf88454f335f54609a4b9ae84b7a2bb0ebc3b29
   languageName: node
   linkType: hard
 

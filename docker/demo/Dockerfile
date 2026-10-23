@@ -1,5 +1,5 @@
 # 1. Install dependencies only when needed
-FROM node:20-slim AS deps
+FROM node:22-slim AS deps
 
 WORKDIR /app
 
@@ -11,7 +11,7 @@ RUN corepack enable && yarn --immutable
 
 
 # 2. Rebuild the source code only when needed
-FROM node:20-slim AS builder
+FROM node:22-slim AS builder
 RUN apt-get update && apt-get install -y --no-install-recommends openssl git
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
@@ -26,7 +26,7 @@ RUN corepack enable && yarn prisma generate
 RUN yarn build
 
 # 3. Production image, copy all the files and run next
-FROM node:20-slim AS runner
+FROM node:22-slim AS runner
 WORKDIR /app
 
 RUN apt-get update && apt-get install -y --no-install-recommends openssl
